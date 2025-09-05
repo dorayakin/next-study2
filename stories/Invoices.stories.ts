@@ -43,12 +43,12 @@
 // };
 
 import type {Meta, StoryObj} from '@storybook/nextjs-vite';
-import {InvoicesPresentation} from '@/app/ui/invoices/invoices-presentation';
+import {TablePresentation} from '@/app/ui/invoices/table-presentation';
 import {InvoicesTable} from "@/app/lib/definitions";
 
-const meta: Meta<typeof InvoicesPresentation> = {
+const meta: Meta<typeof TablePresentation> = {
     title: 'Invoices/InvoicesTable',
-    component: InvoicesPresentation,
+    component: TablePresentation,
     parameters: {
         layout: 'padded',
     },

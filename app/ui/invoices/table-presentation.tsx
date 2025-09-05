@@ -10,7 +10,7 @@ interface InvoicesTableProps {
     invoices: InvoicesTable[];
 }
 
-export function InvoicesPresentation({invoices}: InvoicesTableProps) {
+export function TablePresentation({invoices}: InvoicesTableProps) {
 
     return (
         <div className="mt-6 flow-root">
